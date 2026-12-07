@@ -1,0 +1,22 @@
+# --- Python ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# --- Fichiers écrits par le simulateur (TP3, étape 2 : écoute) ---
+tp_temps_reel/tp3_etape2_*.wav
+
+# --- Corrigés : ne pas publier ---
+*_corrige.py
+*_VProf.ipynb
+*_prof.pdf
+
+# --- Éditeurs / OS ---
+.vscode/
+.idea/
+.spyproject/
+.DS_Store
+Thumbs.db
+*~
+*.tmp
+*.bak
